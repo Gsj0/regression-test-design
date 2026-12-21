@@ -1,0 +1,254 @@
+{
+  "tests": [
+    {
+      "id": "T01",
+      "name": "catalog lists products",
+      "level": "api",
+      "areas": [
+        "catalog"
+      ],
+      "priority": "P1",
+      "minutes": 3
+    },
+    {
+      "id": "T02",
+      "name": "catalog product detail",
+      "level": "api",
+      "areas": [
+        "catalog"
+      ],
+      "priority": "P2",
+      "minutes": 2
+    },
+    {
+      "id": "T03",
+      "name": "catalog images resize",
+      "level": "ui",
+      "areas": [
+        "catalog"
+      ],
+      "priority": "P3",
+      "minutes": 4
+    },
+    {
+      "id": "T04",
+      "name": "cart add item",
+      "level": "api",
+      "areas": [
+        "cart",
+        "catalog"
+      ],
+      "priority": "P1",
+      "minutes": 2
+    },
+    {
+      "id": "T05",
+      "name": "cart remove item",
+      "level": "api",
+      "areas": [
+        "cart"
+      ],
+      "priority": "P2",
+      "minutes": 2
+    },
+    {
+      "id": "T06",
+      "name": "cart persists across reload",
+      "level": "ui",
+      "areas": [
+        "cart"
+      ],
+      "priority": "P2",
+      "minutes": 5
+    },
+    {
+      "id": "T07",
+      "name": "price shows for every product",
+      "level": "api",
+      "areas": [
+        "pricing",
+        "catalog"
+      ],
+      "priority": "P1",
+      "minutes": 3
+    },
+    {
+      "id": "T08",
+      "name": "discount code applies",
+      "level": "api",
+      "areas": [
+        "pricing"
+      ],
+      "priority": "P2",
+      "minutes": 3
+    },
+    {
+      "id": "T09",
+      "name": "discount cannot stack",
+      "level": "api",
+      "areas": [
+        "pricing"
+      ],
+      "priority": "P2",
+      "minutes": 2
+    },
+    {
+      "id": "T10",
+      "name": "checkout totals match cart",
+      "level": "api",
+      "areas": [
+        "checkout",
+        "cart",
+        "pricing"
+      ],
+      "priority": "P1",
+      "minutes": 4
+    },
+    {
+      "id": "T11",
+      "name": "checkout rejects empty cart",
+      "level": "api",
+      "areas": [
+        "checkout"
+      ],
+      "priority": "P2",
+      "minutes": 2
+    },
+    {
+      "id": "T12",
+      "name": "checkout address validation",
+      "level": "ui",
+      "areas": [
+        "checkout"
+      ],
+      "priority": "P2",
+      "minutes": 6
+    },
+    {
+      "id": "T13",
+      "name": "card payment succeeds",
+      "level": "api",
+      "areas": [
+        "payments",
+        "checkout"
+      ],
+      "priority": "P1",
+      "minutes": 5
+    },
+    {
+      "id": "T14",
+      "name": "declined card shows message",
+      "level": "api",
+      "areas": [
+        "payments"
+      ],
+      "priority": "P1",
+      "minutes": 4
+    },
+    {
+      "id": "T15",
+      "name": "refund flow",
+      "level": "api",
+      "areas": [
+        "payments"
+      ],
+      "priority": "P2",
+      "minutes": 7
+    },
+    {
+      "id": "T16",
+      "name": "payment retry after timeout",
+      "level": "api",
+      "areas": [
+        "payments",
+        "checkout"
+      ],
+      "priority": "P3",
+      "minutes": 8
+    },
+    {
+      "id": "T17",
+      "name": "shipping cost by country",
+      "level": "api",
+      "areas": [
+        "shipping"
+      ],
+      "priority": "P2",
+      "minutes": 3
+    },
+    {
+      "id": "T18",
+      "name": "free shipping threshold",
+      "level": "api",
+      "areas": [
+        "shipping",
+        "pricing"
+      ],
+      "priority": "P2",
+      "minutes": 3
+    },
+    {
+      "id": "T19",
+      "name": "order confirmation email",
+      "level": "api",
+      "areas": [
+        "notifications"
+      ],
+      "priority": "P3",
+      "minutes": 6
+    },
+    {
+      "id": "T20",
+      "name": "order status page",
+      "level": "ui",
+      "areas": [
+        "notifications",
+        "checkout"
+      ],
+      "priority": "P2",
+      "minutes": 5
+    },
+    {
+      "id": "T21",
+      "name": "sign in with valid password",
+      "level": "api",
+      "areas": [
+        "auth"
+      ],
+      "priority": "P1",
+      "minutes": 3
+    },
+    {
+      "id": "T22",
+      "name": "sign in rejects bad password",
+      "level": "api",
+      "areas": [
+        "auth"
+      ],
+      "priority": "P1",
+      "minutes": 2
+    },
+    {
+      "id": "T23",
+      "name": "account page shows orders",
+      "level": "ui",
+      "areas": [
+        "account",
+        "auth"
+      ],
+      "priority": "P2",
+      "minutes": 6
+    },
+    {
+      "id": "T24",
+      "name": "search returns catalog matches",
+      "level": "api",
+      "areas": [
+        "search",
+        "catalog"
+      ],
+      "priority": "P2",
+      "minutes": 4
+    }
+  ]
+}
