@@ -72,7 +72,7 @@ The checks cover the properties that must hold whatever the data: a dependency w
 
 ## Links
 
-- X post: pending, the X account is locked pending an email check
+- X post: https://x.com/usifZcs/status/2134955369726173642
 - Bluesky post: https://bsky.app/profile/usifz.bsky.social/post/3n56cmwqbak2e
 - Write-up: https://dev.to/usifz/the-dumb-regression-strategy-nearly-beat-the-clever-one-hld
 - Repository: https://github.com/Gsj0/regression-test-design
