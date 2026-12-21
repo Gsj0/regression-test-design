@@ -1,0 +1,32 @@
+{
+  "description": "Which areas depend on which. A change in an area can reach every area that depends on it, directly or through another area.",
+  "dependsOn": {
+    "catalog": [],
+    "cart": [
+      "catalog"
+    ],
+    "pricing": [
+      "catalog"
+    ],
+    "checkout": [
+      "cart",
+      "pricing"
+    ],
+    "payments": [
+      "checkout"
+    ],
+    "shipping": [
+      "checkout"
+    ],
+    "notifications": [
+      "checkout"
+    ],
+    "auth": [],
+    "account": [
+      "auth"
+    ],
+    "search": [
+      "catalog"
+    ]
+  }
+}
