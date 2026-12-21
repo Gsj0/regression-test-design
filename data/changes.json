@@ -1,0 +1,170 @@
+{
+  "description": "Hand-built evaluation set: a change and the tests that actually failed for it. Constructed to test the selector, not taken from a real history.",
+  "changes": [
+    {
+      "id": "E01",
+      "changedAreas": [
+        "payments"
+      ],
+      "failed": [
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T10"
+      ]
+    },
+    {
+      "id": "E02",
+      "changedAreas": [
+        "catalog"
+      ],
+      "failed": [
+        "T01",
+        "T02",
+        "T04",
+        "T07",
+        "T24"
+      ]
+    },
+    {
+      "id": "E03",
+      "changedAreas": [
+        "pricing"
+      ],
+      "failed": [
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T18"
+      ]
+    },
+    {
+      "id": "E04",
+      "changedAreas": [
+        "auth"
+      ],
+      "failed": [
+        "T21",
+        "T22",
+        "T23"
+      ]
+    },
+    {
+      "id": "E05",
+      "changedAreas": [
+        "cart"
+      ],
+      "failed": [
+        "T04",
+        "T05",
+        "T06",
+        "T10"
+      ]
+    },
+    {
+      "id": "E06",
+      "changedAreas": [
+        "checkout"
+      ],
+      "failed": [
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T16",
+        "T20"
+      ]
+    },
+    {
+      "id": "E07",
+      "changedAreas": [
+        "shipping"
+      ],
+      "failed": [
+        "T17",
+        "T18"
+      ]
+    },
+    {
+      "id": "E08",
+      "changedAreas": [
+        "notifications"
+      ],
+      "failed": [
+        "T19",
+        "T20"
+      ]
+    },
+    {
+      "id": "E09",
+      "changedAreas": [
+        "search"
+      ],
+      "failed": [
+        "T24"
+      ]
+    },
+    {
+      "id": "E10",
+      "changedAreas": [
+        "account"
+      ],
+      "failed": [
+        "T23"
+      ]
+    },
+    {
+      "id": "E11",
+      "changedAreas": [
+        "catalog",
+        "pricing"
+      ],
+      "failed": [
+        "T01",
+        "T07",
+        "T08",
+        "T10",
+        "T18"
+      ]
+    },
+    {
+      "id": "E12",
+      "changedAreas": [
+        "cart",
+        "checkout"
+      ],
+      "failed": [
+        "T04",
+        "T10",
+        "T11",
+        "T12"
+      ]
+    },
+    {
+      "id": "E13",
+      "changedAreas": [
+        "auth",
+        "account"
+      ],
+      "failed": [
+        "T21",
+        "T23"
+      ]
+    },
+    {
+      "id": "E14",
+      "changedAreas": [
+        "payments",
+        "shipping"
+      ],
+      "failed": [
+        "T13",
+        "T14",
+        "T17",
+        "T18"
+      ]
+    }
+  ]
+}
