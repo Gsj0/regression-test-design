@@ -1,0 +1,12 @@
+{
+  "name": "regression-test-design",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Risk-based regression test selection with a measured comparison against direct-only selection",
+  "scripts": {
+    "select": "node src/cli.mjs --changed payments",
+    "evaluate": "node src/evaluate.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
